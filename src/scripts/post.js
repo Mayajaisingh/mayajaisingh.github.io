@@ -14,7 +14,6 @@ async function init() {
     window.location.replace('/404.html');
     return;
   }
-  if (!pathSlug) window.history.replaceState({}, '', `/blog/${encodeURIComponent(slug)}`);
 
   const post = await getPostBySlug(slug);
   if (!post) {
