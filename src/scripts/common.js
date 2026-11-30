@@ -1,6 +1,6 @@
 import '/src/styles/site.css';
 
-const STORAGE_KEY = 'maya-theme';
+const STORAGE_KEY = 'ponprathiba-theme';
 
 export function initTheme() {
   const saved = localStorage.getItem(STORAGE_KEY);

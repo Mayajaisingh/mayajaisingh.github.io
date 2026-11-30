@@ -7,7 +7,7 @@ async function init() {
   initYear();
 
   const [settings, posts] = await Promise.all([getSiteSettings(), getPosts()]);
-  document.title = settings.siteTitle || 'Maya Jaisingh';
+  document.title = `${settings.siteTitle || 'Ponprathiba'} · Finance & Strategy`;
   document.getElementById('site-tagline').textContent = settings.tagline || '';
   document.getElementById('about-text').textContent = settings.about || '';
 

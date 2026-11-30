@@ -3,45 +3,63 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Maya Jaisingh</title>
-    <meta name="description" content="Personal site and writing by Maya Jaisingh." />
+    <title>Ponprathiba · Finance & Strategy</title>
+    <meta name="description" content="Ponprathiba is an engineer turned MBA candidate focused on corporate finance, equity research, and structured case solving." />
     <script type="module" src="/src/scripts/home.js"></script>
   </head>
   <body data-page="home">
     <div class="page-shell">
       <header class="site-header">
-        <a class="brand" href="/">Maya Jaisingh</a>
+        <a class="brand" href="/">Ponprathiba</a>
         <nav aria-label="Primary">
-          <a href="/">Home</a>
-          <a href="/blog/">Blog</a>
+          <a href="/blog/">Writing</a>
           <a href="#about">About</a>
         </nav>
-        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color mode">◐</button>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color mode" title="Toggle color mode">◐</button>
       </header>
 
       <main>
-        <section class="hero">
-          <p class="kicker">Hello, I'm Maya.</p>
-          <h1>Writing about ideas, life, and the internet.</h1>
-          <p id="site-tagline" class="lede"></p>
+        <section class="hero home-hero" aria-labelledby="hero-title">
+          <p class="hero-eyebrow">Engineer → MBA Candidate ('28)</p>
+          <h1 id="hero-title">PONPRATHIBA</h1>
+          <div class="hero-meta">
+            <p class="hero-tagline" id="site-tagline"></p>
+            <p class="hero-role">Finance, strategy<br />and clear decisions.</p>
+          </div>
         </section>
 
-        <section class="post-stream" aria-labelledby="latest-posts">
+        <section id="about" class="intro-grid" aria-labelledby="about-title">
+          <div class="intro-copy">
+            <p class="section-index">01 / About</p>
+            <h2 id="about-title" class="visually-hidden">About Ponprathiba</h2>
+            <p id="about-text" class="about-lede"></p>
+          </div>
+          <aside class="expertise" aria-labelledby="expertise-title">
+            <p class="section-index" id="expertise-title">Focus</p>
+            <ul>
+              <li>Corporate finance</li>
+              <li>Equity research</li>
+              <li>Risk & quantitative analysis</li>
+              <li>Structured case solving</li>
+            </ul>
+          </aside>
+        </section>
+
+        <section class="post-stream writing-section" aria-labelledby="latest-posts">
           <div class="section-title-row">
-            <h2 id="latest-posts">Latest posts</h2>
-            <a class="more-link" href="/blog/">See all</a>
+            <div>
+              <p class="section-index">02 / Writing</p>
+              <h2 id="latest-posts">Ideas in progress</h2>
+            </div>
+            <a class="more-link" href="/blog/">All writing ↗</a>
           </div>
           <ul id="latest-list" class="post-list"></ul>
-        </section>
-
-        <section id="about" class="about">
-          <h2>About</h2>
-          <p id="about-text"></p>
         </section>
       </main>
 
       <footer class="site-footer">
-        <p>© <span id="year"></span> Maya Jaisingh</p>
+        <p>Finance · Strategy · Research</p>
+        <p>© <span id="year"></span> Ponprathiba</p>
       </footer>
     </div>
   </body>

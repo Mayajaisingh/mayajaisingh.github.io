@@ -1,6 +1,6 @@
-# mayajaisingh.github.io
+# Ponprathiba portfolio
 
-Personal website + blog for Maya Jaisingh, deployed to GitHub Pages.
+Personal portfolio and writing site for Ponprathiba, deployed to GitHub Pages.
 
 ## Local development
 

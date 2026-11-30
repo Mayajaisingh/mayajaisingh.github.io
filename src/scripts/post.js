@@ -18,7 +18,7 @@ async function init() {
     return;
   }
 
-  document.title = `${post.title} · Maya Jaisingh`;
+  document.title = `${post.title} · Ponprathiba`;
   document.getElementById('post-date').textContent = formatDate(post.publishDate);
   document.getElementById('post-title').textContent = post.title;
   document.getElementById('post-excerpt').textContent = post.excerpt || '';
