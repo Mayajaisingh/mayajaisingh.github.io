@@ -21,6 +21,9 @@ async function init() {
     window.location.replace('/404.html');
     return;
   }
+  if (post.slug !== slug) {
+    window.history.replaceState({}, '', `/blog/${encodeURIComponent(post.slug)}`);
+  }
 
   document.title = `${post.title} · Ponprathiba`;
   document.getElementById('post-date').textContent = formatDate(post.publishDate);

@@ -14,6 +14,7 @@ for (const file of files) {
   const data = JSON.parse(text);
   posts.push({
     slug: data.slug,
+    file: file,
     title: data.title,
     excerpt: data.excerpt || '',
     tags: data.tags || [],
