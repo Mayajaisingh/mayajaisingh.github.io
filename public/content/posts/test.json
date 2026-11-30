@@ -1,11 +1,11 @@
 {
-  "title": "Test",
-  "slug": "test",
-  "excerpt": "test",
+  "title": "Test blog",
+  "slug": "123",
+  "excerpt": "thumbnail",
   "publishDate": "2026-09-07",
   "status": "published",
   "tags": [
     "test"
   ],
-  "body": "> test\n\npara"
+  "body": "Hello\n![](/uploads/pasted-image-1796013210060.png)\n\ntest"
 }
