@@ -178,8 +178,18 @@ h1, h2, h3, p { overflow-wrap: break-word; }
 .post-content { font-size: 1.08rem; }
 .post-content p { margin: 0 0 1.5rem; }
 .post-content h2, .post-content h3 { margin: 3rem 0 1rem; line-height: 1.2; }
+.post-content h1 { margin: 3rem 0 1rem; font-size: 2.5rem; line-height: 1.1; }
+.post-content ul, .post-content ol { margin: 0 0 1.5rem; padding-left: 1.4rem; }
+.post-content li { margin-bottom: 0.4rem; }
+.post-content blockquote { margin: 2rem 0; padding: 0 0 0 1.4rem; border-left: 3px solid var(--accent); color: var(--muted); font-size: 1.25rem; }
+.post-content blockquote p { margin: 0; }
+.post-content code { padding: 0.12rem 0.3rem; background: var(--surface); font-family: var(--mono); font-size: 0.86em; }
 .post-content pre { overflow: auto; padding: 1.3rem; background: #11120f; color: #f4f5ee; }
+.post-content pre code { padding: 0; background: transparent; }
 .post-content img, .gallery img { width: 100%; border: 1px solid var(--line); }
+.post-content hr { margin: 3rem 0; border: 0; border-top: 1px solid var(--line); }
+.post-content table { width: 100%; border-collapse: collapse; margin: 2rem 0; }
+.post-content th, .post-content td { padding: 0.65rem; border: 1px solid var(--line); text-align: left; }
 .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0.7rem; margin: 1rem 0; }
 .embed-frame { width: 100%; min-height: 320px; border: 1px solid var(--line); }
 

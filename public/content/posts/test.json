@@ -7,14 +7,5 @@
   "tags": [
     "test"
   ],
-  "blocks": [
-    {
-      "type": "quote",
-      "text": "test"
-    },
-    {
-      "type": "paragraph",
-      "text": "para"
-    }
-  ]
+  "body": "> test\n\npara"
 }

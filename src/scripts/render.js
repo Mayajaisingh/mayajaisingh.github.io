@@ -1,4 +1,22 @@
+import DOMPurify from 'dompurify';
+import { marked } from 'marked';
 import { formatDate, safeHtml } from '/src/scripts/common.js';
+
+marked.use({
+  gfm: true,
+  breaks: false,
+});
+
+export function renderPostContent(post) {
+  if (typeof post.body === 'string' && post.body.trim()) {
+    return DOMPurify.sanitize(marked.parse(post.body), {
+      USE_PROFILES: { html: true },
+      ADD_ATTR: ['target', 'rel'],
+    });
+  }
+
+  return renderBlocks(post.blocks || []);
+}
 
 export function renderPostCard(post) {
   const tags = (post.tags || [])

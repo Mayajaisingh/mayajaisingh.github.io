@@ -37,7 +37,6 @@ CMS is mounted at `/admin/`.
 Set `public/admin/config.yml` backend values:
 - `repo`: already set to this repository
 - `branch`: set to the publishing branch (`main` here)
-- `use_graphql: false`: required for reliable direct PAT sign-in
 
 For direct sign-in with a GitHub Personal Access Token, use a classic token (or fine-grained token) with write access to repository contents.
 
@@ -46,16 +45,11 @@ For direct sign-in with a GitHub Personal Access Token, use a classic token (or 
 - Use `publish_mode: simple` so CMS saves content directly to the configured branch.
 - This avoids pull-request API calls that can fail with `Resource not accessible by personal access token` during text entry saves.
 
-## Rich post blocks supported
+### 3) Writing posts
 
-- Paragraphs
-- Headings
-- Quotes
-- Images
-- Galleries
-- Code blocks
-- YouTube embeds
-- Tweet embeds
+The Article field supports rich-text and Markdown modes in the same editor. Use the toolbar for formatting and images, switch to Markdown for source editing, and open the preview pane before publishing.
+
+Markdown supports headings, links, quotes, lists, tables, inline code, code blocks, and images. Existing structured block posts remain compatible with the renderer.
 
 ## GitHub Pages deployment
 

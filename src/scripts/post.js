@@ -1,6 +1,6 @@
 import { formatDate, initTheme, initYear, safeHtml } from '/src/scripts/common.js';
 import { getPostBySlug } from '/src/scripts/content.js';
-import { renderBlocks } from '/src/scripts/render.js';
+import { renderPostContent } from '/src/scripts/render.js';
 
 async function init() {
   initTheme();
@@ -22,7 +22,7 @@ async function init() {
   document.getElementById('post-date').textContent = formatDate(post.publishDate);
   document.getElementById('post-title').textContent = post.title;
   document.getElementById('post-excerpt').textContent = post.excerpt || '';
-  document.getElementById('post-content').innerHTML = renderBlocks(post.blocks || []);
+  document.getElementById('post-content').innerHTML = renderPostContent(post);
   document.getElementById('post-tags').innerHTML = (post.tags || [])
     .map((tag) => `<li><a href="/blog/tags/?tag=${encodeURIComponent(tag)}">${safeHtml(tag)}</a></li>`)
     .join('');
