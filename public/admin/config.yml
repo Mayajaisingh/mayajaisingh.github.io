@@ -29,6 +29,7 @@ collections:
     format: json
     identifier_field: title
     summary: "{{title}} — {{publishDate}}"
+    preview_path: "blog/{{slug}}"
     editor:
       preview: true
     fields:

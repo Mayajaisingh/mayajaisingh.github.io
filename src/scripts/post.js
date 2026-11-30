@@ -6,11 +6,15 @@ async function init() {
   initTheme();
   initYear();
 
-  const slug = new URL(window.location.href).searchParams.get('slug');
+  const url = new URL(window.location.href);
+  const pathMatch = url.pathname.match(/^\/blog\/([^/]+)\/?$/);
+  const pathSlug = pathMatch && pathMatch[1] !== 'post' ? decodeURIComponent(pathMatch[1]) : null;
+  const slug = pathSlug || url.searchParams.get('slug');
   if (!slug) {
     window.location.replace('/404.html');
     return;
   }
+  if (!pathSlug) window.history.replaceState({}, '', `/blog/${encodeURIComponent(slug)}`);
 
   const post = await getPostBySlug(slug);
   if (!post) {

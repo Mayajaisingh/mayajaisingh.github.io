@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "content:index": "node scripts/generate-content-index.mjs",
-    "build": "npm run content:index && vite build",
+    "post:routes": "node scripts/generate-post-routes.mjs",
+    "build": "npm run content:index && vite build && npm run post:routes",
     "preview": "vite preview"
   },
   "devDependencies": {

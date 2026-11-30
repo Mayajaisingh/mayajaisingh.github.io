@@ -26,7 +26,7 @@ export function renderPostCard(post) {
   return `
     <li>
       <time datetime="${safeHtml(post.publishDate)}">${formatDate(post.publishDate)}</time>
-      <h3><a href="/blog/post/?slug=${encodeURIComponent(post.slug)}">${safeHtml(post.title)}</a></h3>
+      <h3><a href="/blog/${encodeURIComponent(post.slug)}">${safeHtml(post.title)}</a></h3>
       <p>${safeHtml(post.excerpt || '')}</p>
       <div class="tags-list">${tags}</div>
     </li>
