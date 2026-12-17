@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">India–US Interim Bilateral Trade Agreement, December 2026</title>
+  <desc id="desc">Key figures: 17% additional US tariff, more than 1,850 exempt product lines worth about $16 billion, and a $500 billion bilateral trade goal by 2030.</desc>
+  <defs>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e4572e" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#e4572e" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#11120f"/>
+  <circle cx="1080" cy="90" r="260" fill="url(#glow)"/>
+  <g font-family="Manrope, 'Helvetica Neue', Arial, sans-serif">
+    <text x="60" y="92" fill="#e4572e" font-family="'DM Mono', monospace" font-size="20" letter-spacing="3">TRADE POLICY · DECEMBER 2026</text>
+    <text x="60" y="180" fill="#f0f1e9" font-size="60" font-weight="700">India–US Interim Bilateral</text>
+    <text x="60" y="250" fill="#f0f1e9" font-size="60" font-weight="700">Trade Agreement</text>
+    <text x="60" y="305" fill="#aaae9f" font-size="24">Announced on the sidelines of the G20 Leaders' Summit, Miami · Dec 14–15, 2026</text>
+
+    <g>
+      <rect x="60" y="370" width="340" height="200" rx="10" fill="#20231d" stroke="#3b4036"/>
+      <text x="90" y="450" fill="#ff7950" font-size="68" font-weight="700">17%</text>
+      <text x="90" y="500" fill="#cfd1c8" font-size="21">additional US tariff,</text>
+      <text x="90" y="530" fill="#cfd1c8" font-size="21">down from 25% proposed</text>
+    </g>
+    <g>
+      <rect x="430" y="370" width="340" height="200" rx="10" fill="#20231d" stroke="#3b4036"/>
+      <text x="460" y="450" fill="#ff7950" font-size="68" font-weight="700">1,850+</text>
+      <text x="460" y="500" fill="#cfd1c8" font-size="21">product lines exempt,</text>
+      <text x="460" y="530" fill="#cfd1c8" font-size="21">worth roughly $16 billion</text>
+    </g>
+    <g>
+      <rect x="800" y="370" width="340" height="200" rx="10" fill="#20231d" stroke="#3b4036"/>
+      <text x="830" y="450" fill="#ff7950" font-size="68" font-weight="700">$500B</text>
+      <text x="830" y="500" fill="#cfd1c8" font-size="21">bilateral trade goal by 2030,</text>
+      <text x="830" y="530" fill="#cfd1c8" font-size="21">up from $240–250B today</text>
+    </g>
+  </g>
+</svg>

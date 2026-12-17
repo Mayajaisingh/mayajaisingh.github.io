@@ -1,23 +1,16 @@
 [
   {
-    "slug": "draft-example",
-    "title": "Draft example",
-    "excerpt": "This should stay hidden until published.",
+    "slug": "india-us-interim-trade-agreement-december-2026",
+    "file": "india-us-interim-trade-agreement.json",
+    "title": "The December 2026 India–US Interim Bilateral Trade Agreement: Tariff Mechanics, Growth Catalysts, and Sectoral Winners",
+    "excerpt": "Why a 17% US tariff still leaves India ahead of China, Vietnam and Bangladesh — and which Indian sectors and companies stand to gain from the Miami deal.",
     "tags": [
-      "draft"
+      "trade",
+      "economy",
+      "india",
+      "markets"
     ],
-    "publishDate": "2026-12-01",
-    "status": "draft"
-  },
-  {
-    "slug": "welcome-to-my-new-site",
-    "title": "Welcome to my new site",
-    "excerpt": "A short note about what I'll be writing here.",
-    "tags": [
-      "announcement",
-      "writing"
-    ],
-    "publishDate": "2026-09-01",
+    "publishDate": "2026-12-17",
     "status": "published"
   }
 ]
